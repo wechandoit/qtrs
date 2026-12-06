@@ -81,6 +81,11 @@ fn rcc_candidates() -> Vec<String> {
         "rcc5".into(),
         "rcc-qt5".into(),
         "rcc".into(),
+        "rcc6.exe".into(),
+        "rcc-qt6.exe".into(),
+        "rcc5.exe".into(),
+        "rcc-qt5.exe".into(),
+        "rcc.exe".into(),
     ]
 }
 
@@ -92,6 +97,11 @@ fn uic_candidates() -> Vec<String> {
         "uic5".into(),
         "uic-qt5".into(),
         "uic".into(),
+        "uic6.exe".into(),
+        "uic-qt6.exe".into(),
+        "uic5.exe".into(),
+        "uic-qt5.exe".into(),
+        "uic.exe".into(),
     ]
 }
 
