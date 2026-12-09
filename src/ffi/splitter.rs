@@ -276,9 +276,37 @@ unsafe extern "C++" {
         button_box: *mut QDialogButtonBox, buttons: i32,
     );
     unsafe fn QDialogButtonBox_button(
-        box_: *mut QDialogButtonBox, button: i32,
+        box_: *mut QDialogButtonBox,
+        button: i32,
     ) -> *mut QPushButton;
+
+    unsafe fn QDialogButtonBox_addStandardButton(
+        box_: *mut QDialogButtonBox,
+        button: i32,
+    ) -> *mut QPushButton;
+
+    unsafe fn QDialogButtonBox_addButton(
+        box_: *mut QDialogButtonBox,
+        button: *mut QPushButton,
+        role: i32,
+    );
+
+    // ButtonRole constants
+
+    unsafe fn QDialogButtonBox_InvalidRole() -> i32;
+    unsafe fn QDialogButtonBox_AcceptRole() -> i32;
+    unsafe fn QDialogButtonBox_RejectRole() -> i32;
+    unsafe fn QDialogButtonBox_DestructiveRole() -> i32;
+    unsafe fn QDialogButtonBox_ActionRole() -> i32;
+    unsafe fn QDialogButtonBox_HelpRole() -> i32;
+    unsafe fn QDialogButtonBox_YesRole() -> i32;
+    unsafe fn QDialogButtonBox_NoRole() -> i32;
+    unsafe fn QDialogButtonBox_ResetRole() -> i32;
+    unsafe fn QDialogButtonBox_ApplyRole() -> i32;
+
     unsafe fn QDialogButtonBox_delete(box_: *mut QDialogButtonBox);
+
+    unsafe fn QDialogButtonBox_buttonCount(box_: *mut QDialogButtonBox) -> i32;
 
     // ============================================================
     // QDockWidget
